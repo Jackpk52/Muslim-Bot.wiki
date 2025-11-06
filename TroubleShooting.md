@@ -277,7 +277,7 @@ When creating a GitHub issue, include:
 
 ---
 
-**Need more help?** Check our [GitHub Issues](https://github.com/Jackpk/muslim-bot52/issues) or create a new issue!
+**Need more help?** Check our [GitHub Issues](https://github.com/Jackpk52/Muslim-Bot/issues) or create a new issue!
 *May Allah make this bot beneficial for the Ummah* 🤲
 ```
 
